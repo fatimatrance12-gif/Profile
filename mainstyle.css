@@ -1,0 +1,566 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&family=Varela+Round&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.aboutmebg{
+    background-color: #1d1d1dbb;
+    background-blend-mode: lighten;
+    height: 0 auto;
+            
+}
+
+.skills{
+  text-align: center;
+  color: white;
+  padding: 20px;
+  border-bottom: solid white;
+  font-size: 50px;
+}
+
+.skills-container{
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  height: auto;
+  background-color: #707070;
+  padding: 20px;
+  margin-bottom: 1%;
+}
+
+ul{
+  margin-left: 160px;
+  font-size: 25px;
+}
+
+.start-container{
+  color: white;
+  display: flex;
+  width: auto;
+  height: auto;
+  background-color: #868686a2;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  margin-bottom: 1%;
+  gap: 20px;
+}
+
+.img-start{
+  border-radius: 30%;
+}
+
+.img-start:hover{
+  transform: scale(1.1);
+}
+
+.container{
+  display: block;
+  padding: 10%;
+  padding-left: 25%;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.logo{
+  color: white;
+  font-weight: bold;
+  padding-left: 5px;
+}
+
+body{
+  font-family: "Varela Round";
+  background-color: #fff8cc;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: 100px;
+}
+
+.square-skills1{
+    display:flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background-color:#d8cfbc;
+    height: auto;
+    width: auto;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 1px 2px 5px black;
+}
+
+.square-skills1 i{
+    font-size: 80px;
+    float: left;
+}
+
+
+.square-skills1 div{
+    margin: 1%
+}
+
+.square-skills1 div p{
+    font-size: 18px;
+    text-align:left;
+    margin-left: 9%;
+}
+
+.square-contact{
+    margin-left: 20%;
+    margin-top: 2%;
+    margin-bottom: 10%;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    gap: 1%;
+    text-align: center;
+    font-size: 30px;
+    margin: 0 auto;
+    margin-bottom: 2%;
+}
+
+.square-contact div{
+    border: none;
+    box-shadow: 2px 2px 2px #000000;
+    border-radius: 10px;
+    border-width: 1px;
+    background-color: #d8cfbc;
+    padding-top: 30px;
+    height: 250px;
+    width: 300px;
+}
+
+.square-contact p{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.square-contact-div-send{
+    border: none;
+    box-shadow: 2px 2px 2px #000000;
+    border-radius: 10px;
+    border-width: 1px;
+    background-color: #d8cfbc;
+    padding-top: 30px;
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-bottom: 2%;
+    height: auto;
+    width: auto;
+}
+
+.square-contact-div-send i{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 30px;
+}
+
+
+.square-contact-div-send div{
+    text-align: center;
+    align-content: center;
+    padding-left: 20px;
+}
+
+.square-contact-div-send div p{
+    font-weight: bold;
+    padding-bottom: 30px;
+    font-size: 18px;
+}
+
+.square-contact-div-send form input,
+.square-contact-div-send form textarea {
+      width: 80%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 3px;
+      outline: none;
+      font-size: 14px;
+      box-shadow: 5px 2px 5px black;
+    }
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(17,24,34, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.img-section{
+  text-align: center;
+  margin-bottom: 2%;
+}
+
+img{
+  height: auto;
+  width: 300px;
+  border-radius: 5%;
+  box-shadow: 2px 2px 2px black;
+}
+
+img:hover{
+  transform: scale(1.1);
+  transition: ease 1s;
+}
+
+audio{
+  padding-top: 1.5%;
+}
+
+nav a, section a {
+  text-decoration: none;
+  text-align: center;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 12px;
+  margin: 0 10px;
+  border-radius: 10px;
+  width: 200px;
+  background-color:#6c6a6a;
+  transition: all 0.3s ease;
+  font-size: 20px;
+}
+
+nav a:hover, section a:hover {
+  background-color: #fffdeb;
+  color: #000;
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.356);
+}
+
+.selected-a{
+  background-color: #fffdeb;
+  color: #000;
+  scale: 0.9;
+}
+
+.about-infobox{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    background-color: #d8cfbc;
+    border-radius: 25px;
+    border-style: outset;
+    border-width: 2px;
+    border-color: #414141;
+    padding: 20px;
+    padding-left: 100px;
+    box-shadow: 5px 5px 5px 5px black;
+    margin-right: 2%;
+}
+
+.img-about-song{
+    height: 150px;
+    width: 150px;
+    border-radius: 5%;
+    display: block;
+    margin: 0 auto;
+}
+
+.img-about{
+    margin-right: 5%;
+    margin-top: 2%;
+    margin-left: 5%;
+    height: 400px;
+    width: 300px;
+    border-radius: 10%;
+    box-shadow: 5px 5px 5px #000000;
+    float: left;
+}
+
+.song-title{
+    font-size: 30px;
+    display: block;
+    margin: auto;
+}
+
+.song-box{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    background-color: #d8cfbc;
+    border-radius: 25px;
+    border-style: outset;
+    border-width: 2px;
+    border-color: #414141;
+    padding: 20px;
+    box-shadow: 5px 5px 5px 5px black;
+    height: auto;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.project-title{
+  font-weight: bold;
+  margin-bottom: 5%;
+}
+
+.project-desc{
+  font-size: 20px;
+  text-align: justify;
+}
+
+.img-project{
+  float: left;
+  height: auto;
+  width: 300px;
+  border-radius: 10%;
+  box-shadow: 5px 5px 5px #000000;
+  margin-right: 100px;
+}
+
+.project-infobox{
+  display: block;
+  text-align: center;
+  background-color: #d8cfbc;
+  border-radius: 25px;
+  border-color: #414141;
+  padding: 20px;
+  box-shadow: 5px 5px 5px 5px black;
+  margin: 0 auto;
+  margin-bottom: 2%;
+  flex-direction: column;
+}
+
+
+.skill-title{
+  padding-left: 140px;
+}
+
+.skill-description{
+  padding-left: 60px;
+}
+
+.footer-container {
+    background-color: #333740;
+    color: #ffffff;
+    padding: 60px 20px 0;
+    box-shadow: 5px 5px 5px 5px black;
+    margin-top: auto;
+}
+
+.footer-main {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-main h1 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.footer-main p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #ffffff;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: "Varela Round";
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px white;
+}
+
+.footer-bottom {
+    background: #111822;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.copyright {
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.copyright a {
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+.copyright a:hover {
+    text-decoration: underline;
+}
+
+.download-button{
+  font-family: "Varela Round";
+    text-decoration: none;
+    border: none;
+    color: white;
+    height: auto;
+    width: 200px;
+    border-radius: 20px;
+    text-align: center;
+    background-color:#6c6a6a;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+a:link{
+  text-decoration-line: none;
+}
+
+a:visited{
+  text-decoration-line: none;
+}
+
+button{
+    font-family: "Varela Round";
+    text-decoration: none;
+    border: none;
+    color: white;
+    height: 50px;
+    width: 200px;
+    border-radius: 20px;
+    text-align: center;
+    background-color:#6c6a6a;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-left: 10%;
+    margin-bottom: 2%;
+}
+
+button:hover{
+    transform: scale(1.1);
+    transition: ease 0.5s;
+    opacity: 100%;
+    background-color: #fffdeb;
+    color: black;
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+  nav a {
+    margin: 8px 0;
+    width: 80%;
+    text-align: center;
+  }
+  .about-infobox {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    padding-left: 20px;
+    width: 95%; 
+  }
+  .img-about {
+    width: 100%;
+    height: auto;
+    margin: 0 auto 20px auto;
+  }
+
+  .about-infobox {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .about-text {
+    font-size: 18px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+
+  nav a {
+    font-size: 16px;
+    width: 90%;
+  }
+
+  .song-title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 70px;
+  }
+
+  .about-infobox {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .img-about {
+    width: 80%;
+    margin: 0 auto 20px;
+  }
+
+  .img-about-song {
+    width: 95%;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
